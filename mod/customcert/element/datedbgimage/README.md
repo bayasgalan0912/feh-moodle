@@ -11,8 +11,11 @@
    - `bg-jambaajamts.jpg` — САНХҮҮГИЙН ЗОХИЦУУЛАХ ХОРООНЫ АЖЛЫН АЛБАНЫ ДАРГА Т.ЖАМБААЖАМЦ (одоогийн зураг)
    - `bg-itgelsuren.jpg` — ...АЖЛЫН АЛБАНЫ ДАРГЫН АЛБАН ҮҮРГИЙГ ТҮР ОРЛОН ГҮЙЦЭТГЭГЧ Б.ИТГЭЛСҮРЭН
    - `bg-tsogtgerel.jpg` — ...АЖЛЫН АЛБАНЫ ДАРГЫН АЛБАН ҮҮРГИЙГ ТҮР ОРЛОН ГҮЙЦЭТГЭГЧ С.ЦОГТГЭРЭЛ
+   Зургуудыг эхлээд Site administration → Plugins → Activity modules → Custom certificate → **Upload image** хэсэгт
+   upload хийнэ. Ингэснээр element-ийн сонголтын жагсаалтад шууд гарч ирнэ.
+   Гарын үсэг, тамгатай зургийг git-д commit хийхгүй.
 2. Гэрчилгээний template-ийг засах → хуучин **Background image** element-ийг устгана.
-3. **Background image by issue date** element нэмнэ, зургуудаа upload хийгээд:
+3. **Background image by issue date** element нэмнэ, жагсаалтаас зургуудаа сонгоно:
    - Period 1: `bg-jambaajamts.jpg` (огноогүй — бусад бүх хугацаанаас өмнөх)
    - Period 2: `bg-itgelsuren.jpg`, Valid from = 2025-01-17
    - Period 3: `bg-tsogtgerel.jpg`, Valid from = 2025-06-09
